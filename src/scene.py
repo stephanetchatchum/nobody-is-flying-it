@@ -10,6 +10,9 @@ def build_aircraft(size=5):
     distance = APPROACH_HEIGHT/math.tan(math.radians(GLIDE_SLOPE_DEG))
     root = Entity(position=(0, APPROACH_HEIGHT, -distance), scale=size)
 
+    root.vz = 70
+    root.vy = 0
+
     # fuselage and cockpit window
     Entity(parent=root, model='sphere', color=color.white, scale=(1.2, 1.2, 8))
     Entity(parent=root, model='sphere', color=color.dark_gray,
